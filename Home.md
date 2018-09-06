@@ -18,7 +18,7 @@ DRINKS:
 5 Kisten $BIER (1 Kasten pro Nase)
 4L Tonic
 1 Kisten $MATE
-1 Palette Red Bull (24 Stück?)
+12 Red Bull
 2 Kästen $WASSER
 
 FRÜHSTÜCK:
@@ -63,9 +63,7 @@ FLEISCH & NonFLEISCH:
 ---------------------
 2 Packungen Grillwürstchen
 8 Nobelburger
-2 Packungen Cevapcicis (MK)
-2 Steaks
-1 Pkg Schaschliks
+4 Packungen Cevapcicis (MK)
 6 Packungen Bacon (125g)
 6 Packungen Grillkäse
 
