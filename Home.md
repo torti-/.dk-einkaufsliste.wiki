@@ -16,6 +16,7 @@ Große Säge
 DRINKS:
 -------
 5 Kisten $BIER (1 Kasten pro Nase)
+4L Tonic
 1 Kisten $MATE
 1 Palette Red Bull (24 Stück?)
 2 Kästen $WASSER
