@@ -6,12 +6,8 @@ HARDWARE:
 ---------
 4 Beutel Kohle 
 2 Flaschen Sicherheitsanzünder
-20 Pappteller
-25 Becher
-15 Schnapsbecker
 1 Packung Küchenrollen
 wenig Klopapier (eine Packung ist eh zu viel)
-Plastikgabeln
 1 Rolle Gaffa (Tesa, schwarz)
 Trockeneis für 2 Kühltruhen (10 Kg)
 2 Paar Arbeitshandschuhe
@@ -49,6 +45,7 @@ FOOD:
 1 kleines Glas Steakpfeffer
 4 Gurken
 1 Netz rote Zwiebeln
+2 Bund Frühlingszwiebeln
 5 Salatköppe
 2 Auberginen
 6 große Tomaten
