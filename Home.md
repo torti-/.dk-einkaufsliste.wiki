@@ -55,6 +55,7 @@ FOOD:
 9 Maiskolben
 Chips/Munchies (Menge egal)
 4-6 Packungen Eierwaffeln
+2 Packungen Manner (Österreichische Waffelscheisse)
 10 10er Packs Balisto (gemischt, viel orange)
 
 FLEISCH & NonFLEISCH:
