@@ -15,6 +15,7 @@ Plastikgabeln
 1 Rolle Gaffa (Tesa, schwarz)
 Trockeneis für 2 Kühltruhen (10 Kg)
 2 Paar Arbeitshandschuhe
+Große Säge
 
 DRINKS:
 -------
