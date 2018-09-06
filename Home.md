@@ -1,3 +1,4 @@
+<pre>
 2018 Einkaufsliste - 5 Leute
 -----------------------------
 
@@ -73,3 +74,4 @@ HEALTH & BEAUTY:
 Sodbrennkack
 Aspirin
 Mücken-Kack
+</pre>
